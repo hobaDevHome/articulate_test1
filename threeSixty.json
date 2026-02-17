@@ -1,0 +1,62 @@
+{
+  "version": "3.104.35448.0",
+  "course_id": "60NBHZvriDU",
+  "title": "تقييم مادة التاريخ",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6Vz6mWSupWq",
+      "title": "تقييم مادة التاريخ",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5my0x1lTZ0v",
+      "title": "النتيجة",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6mkDqtaTqhm",
+      "title": "قامت ثورة 1919 بقيادة سعد زغلول ضد الاحتلال البريطاني.",
+      "scene_index": "Q2.1"
+    },
+    {
+      "id": "5VbrqF1iw7r",
+      "title": "متى تم توقيع معاهدة الجلاء بين مصر وبريطانيا؟",
+      "scene_index": "Q2.2"
+    },
+    {
+      "id": "6r2YgtPfyuU",
+      "title": "قاد الحملة الفرنسية على مصر القائد ________ عام 1798",
+      "scene_index": "Q2.3"
+    },
+    {
+      "id": "6mgDQunApS2",
+      "title": "من نتائج ثورة 23 يوليو 1952",
+      "scene_index": "Q2.4"
+    },
+    {
+      "id": "6JYQhCC0kLJ",
+      "title": "قاد الحملة الفرنسية على مصر القائد ________ عام 1798.",
+      "scene_index": "Q2.5"
+    },
+    {
+      "id": "6jefwTaBnDO",
+      "title": "صل بين الحدث والشخصية المرتبطة به",
+      "scene_index": "Q2.6"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 635
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}
